@@ -427,7 +427,10 @@ function renderList(container, items, paneNum, isFocusMode = false) {
     return `
       <div class="${cardClass}" data-id="${item.id}" data-pane="${paneNum}">
         <div class="feed-card-header">
-          <span class="source-badge" title="${escapeHtml(item.source)}">${escapeHtml(item.source)}</span>
+          <div class="feed-card-header-left">
+            ${isUnread ? `<span class="unread-dot ${isCrit ? 'crit' : ''}" title="${isCrit ? 'Critical Unread' : 'Unread'}"></span>` : ''}
+            <span class="source-badge" title="${escapeHtml(item.source)}">${escapeHtml(item.source)}</span>
+          </div>
           <span class="time-stamp">${relativeTime(item.published_at)}</span>
         </div>
         <div class="feed-card-title">${escapeHtml(item.title)}</div>
