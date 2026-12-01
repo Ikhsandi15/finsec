@@ -82,6 +82,12 @@ feeds:
     - name: "ZachXBT On-Chain Intel"
       url: "https://t.me/s/zachxbt"
       type: "telegram"
+    - name: "The Economist: Finance"
+      url: "https://www.economist.com/finance-and-economics/rss.xml"
+      type: "rss"
+    - name: "The Economist: Business"
+      url: "https://www.economist.com/business/rss.xml"
+      type: "rss"
 
   pane3_id_macro:
     - name: "CNBC ID Market"
