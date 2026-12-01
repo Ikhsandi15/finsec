@@ -88,6 +88,12 @@ feeds:
     - name: "The Economist: Business"
       url: "https://www.economist.com/business/rss.xml"
       type: "rss"
+    - name: "The Economist: Asia"
+      url: "https://www.economist.com/asia/rss.xml"
+      type: "rss"
+    - name: "The Economist: Leaders"
+      url: "https://www.economist.com/leaders/rss.xml"
+      type: "rss"
 
   pane3_id_macro:
     - name: "CNBC ID Market"
